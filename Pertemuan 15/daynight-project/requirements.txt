@@ -1,0 +1,7 @@
+flask
+ai-edge-litert
+numpy
+scikit-learn==1.6.1
+scikit-image
+opencv-python-headless
+gunicorn
